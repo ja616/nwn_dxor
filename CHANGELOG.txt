@@ -8,7 +8,7 @@
 
 2022-04-04    Paolo Baldini    <paolobaldini01@gmail.com>
     Release 2.0.0
-    * The nanowire-network simulator library now use cupy. The previous version
+    * The nanowire-network simulator library now use numpy. The previous version
       of the graphs are not 100% compatible.
 
 2022-01-19    Paolo Baldini    <paolobaldini01@gmail.com>

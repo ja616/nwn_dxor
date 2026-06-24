@@ -1,4 +1,4 @@
-import cupy as cp
+import numpy as cp
 
 from nn_simulator import non_ground_selection, minimum_distance_selection
 from nn_simulator.model.device.network import Network

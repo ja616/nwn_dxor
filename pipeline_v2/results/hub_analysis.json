@@ -1,0 +1,136 @@
+{
+  "task_it_subsets": {
+    "mnist": [
+      6,
+      1,
+      5,
+      11,
+      10
+    ],
+    "narma10": [
+      1,
+      3,
+      6,
+      11,
+      4
+    ],
+    "mackey_glass": [
+      1,
+      10,
+      3,
+      11,
+      6
+    ]
+  },
+  "task_deg_subsets": {
+    "mnist": [
+      1,
+      5,
+      11,
+      3,
+      10
+    ],
+    "narma10": [
+      1,
+      5,
+      11,
+      3,
+      10
+    ],
+    "mackey_glass": [
+      1,
+      5,
+      11,
+      3,
+      10
+    ]
+  },
+  "hub_electrode_idx": 6,
+  "hub_per_task": {
+    "mnist": {
+      "it_rank": 1,
+      "degree_rank": 6,
+      "in_it_top5": true,
+      "in_deg_top5": false,
+      "MI_in": 9.337281647945522,
+      "MI_out": 2.2250451501230337,
+      "Temporal_MI": 2.130653895999159,
+      "Lagged_MI": 2.169576840197907,
+      "Topo_degree": 0.0032,
+      "Redundancy": 2.995117668747319,
+      "Score": 0.8333389790369164
+    },
+    "narma10": {
+      "it_rank": 3,
+      "degree_rank": 6,
+      "in_it_top5": true,
+      "in_deg_top5": false,
+      "MI_in": 4.532671669621159,
+      "MI_out": 0.1677388669268191,
+      "Temporal_MI": 0.0235860460158487,
+      "Lagged_MI": 0.0732409210525659,
+      "Topo_degree": 0.0032,
+      "Redundancy": 4.509722580024146,
+      "Score": 0.7207536606760383
+    },
+    "mackey_glass": {
+      "it_rank": 5,
+      "degree_rank": 6,
+      "in_it_top5": true,
+      "in_deg_top5": false,
+      "MI_in": 4.208664228468014,
+      "MI_out": 1.5514948860353357,
+      "Temporal_MI": 2.191712755674913,
+      "Lagged_MI": 1.1919136779745507,
+      "Topo_degree": 0.0032,
+      "Redundancy": 4.41564426111906,
+      "Score": 0.7681931570255063
+    }
+  },
+  "jaccard_it": {
+    "mnist_vs_narma10": 0.42857142857142855,
+    "mnist_vs_mackey_glass": 0.6666666666666666,
+    "narma10_vs_mackey_glass": 0.6666666666666666
+  },
+  "jaccard_deg": {
+    "mnist_vs_narma10": 1.0,
+    "mnist_vs_mackey_glass": 1.0,
+    "narma10_vs_mackey_glass": 1.0
+  },
+  "permutation_test": {
+    "observed_mean_jaccard": 0.5873015873015873,
+    "null_mean": 0.1987195767195767,
+    "null_std": 0.07630836448450343,
+    "z_score": 5.09225971762143,
+    "p_value": 0.0004,
+    "n_permutations": 10000,
+    "significant": true
+  },
+  "mnist_hub_exclusion": {
+    "normal_it_top5": [
+      6,
+      1,
+      5,
+      11,
+      10
+    ],
+    "normal_accuracy": 0.4951,
+    "no_hub_it_top5": [
+      1,
+      5,
+      11,
+      10,
+      3
+    ],
+    "no_hub_accuracy": 0.7109,
+    "forced_hub_top5": [
+      1,
+      5,
+      6,
+      10,
+      11
+    ],
+    "forced_hub_accuracy": 0.4951,
+    "hub_contribution": -0.2158
+  }
+}

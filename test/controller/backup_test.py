@@ -1,4 +1,4 @@
-import cupy as cp
+import numpy as cp
 
 from nn_simulator import default as i_default
 from nn_simulator.controller.backup import save, exist, read

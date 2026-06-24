@@ -18,7 +18,7 @@ classifiers	= [
 
 [build-system]
 requires	= [
-    'cupy-cuda12x',
+    'numpy',
     'matplotlib',
     'networkx',
     'numpy',
