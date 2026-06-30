@@ -48,7 +48,7 @@ if __name__ == "__main__":
                     # Deterministic methods
                     for m_name, m_func in methods.items():
                         idx_list = m_func(k)
-                        model = PolynomialRLS(input_dim=k, degree=2)
+                        model = PolynomialRLS(n_electrodes=k, degree=2)
                         for x, y in zip(X_tr[:, idx_list], Y_tr):
                             model.update(x, y)
                         acc = model.evaluate(X_te[:, idx_list], Y_te)
@@ -62,7 +62,7 @@ if __name__ == "__main__":
                     for trial in range(10):
                         np.random.seed(seed + trial)
                         idx_list = np.random.choice(electrodes, k, replace=False).tolist()
-                        model = PolynomialRLS(input_dim=k, degree=2)
+                        model = PolynomialRLS(n_electrodes=k, degree=2)
                         for x, y in zip(X_tr[:, idx_list], Y_tr):
                             model.update(x, y)
                         rand_accs.append(model.evaluate(X_te[:, idx_list], Y_te))
